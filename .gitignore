@@ -1,0 +1,34 @@
+# Node / frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.vercel/
+frontend/.env
+frontend/.env.local
+frontend/.env*.local
+frontend/.env.*
+!frontend/.env.example
+
+# Python / backend
+backend/.venv/
+backend/__pycache__/
+backend/.pytest_cache/
+backend/.mypy_cache/
+backend/.ruff_cache/
+backend/.env
+backend/.env.*
+!backend/.env.example
+backend/*.pyc
+backend/**/*.pyc
+backend/**/*.pyo
+backend/**/__pycache__/
+__pycache__/
+*.py[cod]
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Generated
+.21st-cache/

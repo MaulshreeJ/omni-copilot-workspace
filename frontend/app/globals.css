@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-sans: "-apple-system", "BlinkMacSystemFont", "SF Pro Display", "Segoe UI", "Helvetica Neue", sans-serif;
+  --font-display: "-apple-system", "BlinkMacSystemFont", "SF Pro Display", "Segoe UI", sans-serif;
+  --background: 0 0% 100%;
+  --foreground: 345 30% 25%;
+  --card: 0 0% 100%;
+  --card-foreground: 345 30% 25%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 345 30% 25%;
+  --primary: 345 100% 90%;
+  --primary-foreground: 345 60% 40%;
+  --secondary: 345 40% 98%;
+  --secondary-foreground: 345 30% 25%;
+  --muted: 345 20% 97%;
+  --muted-foreground: 345 15% 55%;
+  --accent: 345 40% 98%;
+  --accent-foreground: 345 30% 25%;
+  --destructive: 345 90% 50%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 345 20% 94%;
+  --input: 345 20% 94%;
+  --ring: 345 100% 90%;
+  --radius: 1.5rem;
+}
+
+.dark {
+  --background: 345 20% 5%;
+  --foreground: 345 40% 95%;
+  --card: 345 20% 8%;
+  --card-foreground: 345 40% 95%;
+  --popover: 345 20% 8%;
+  --popover-foreground: 345 40% 95%;
+  --primary: 345 100% 85%;
+  --primary-foreground: 345 30% 15%;
+  --secondary: 345 20% 15%;
+  --secondary-foreground: 345 40% 95%;
+  --muted: 345 20% 15%;
+  --muted-foreground: 345 10% 70%;
+  --accent: 345 20% 15%;
+  --accent-foreground: 345 40% 95%;
+  --destructive: 0 62% 30%;
+  --destructive-foreground: 0 0% 98%;
+  --border: 345 20% 18%;
+  --input: 345 20% 18%;
+  --ring: 345 100% 85%;
+}
+
+.bg-heart-pattern {
+  background-color: transparent;
+  background-image: radial-gradient(circle at center, currentColor 20%, transparent 20%),
+                    radial-gradient(circle at center, currentColor 20%, transparent 20%);
+  background-size: 40px 40px;
+  background-position: 0 0, 20px 20px;
+  opacity: 0.03;
+}
+
+* {
+  @apply border-border;
+}
+
+body {
+  @apply bg-background text-foreground antialiased;
+  font-family: var(--font-sans), sans-serif;
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-display), var(--font-sans), sans-serif;
+}
